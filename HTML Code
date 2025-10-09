@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Independent Expenditure in the NYC Mayoral Race</title>
+</head>
+<body>
+
+
+
+<div><iframe title="Independent Expenditure by Candidate in NYC Mayoral Race" aria-label="Grouped column chart" id="datawrapper-chart-VAvTP" src="https://datawrapper.dwcdn.net/VAvTP/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="464" data-external="1"></iframe><script type="text/javascript">window.addEventListener("message",function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r,i=0;r=e[i];i++)if(r.contentWindow===a.source){var d=a.data["datawrapper-height"][t]+"px";r.style.height=d}}});</script> </div>
+<h1>Visuals created by Chase Quinn. Data taken from NYC Campaign Finance Board (<a href="https://www.nyccfb.info/VSApps/WebForm_Finance_Summary.aspx?as_election_cycle=2025" /a>) </h1>
+
+<h1>By Chase Quinn, October 12th, 2025</h1>
+
+<p>Above is a graph created based upon independent expenditure data for the main candidates in the 2025 NYC mayoral election. Note that data for Curtis Sliwa was not provided by the finance board. As defined formally by the Federal Elections Commission, independent expenditure is <q>…an expenditure for a communication that expressly advocates the election or defeat of a clearly identified candidate and which is not made in coordination with any candidate or their campaign or political party.</q> </p>
+<p> The chart tells quite a story. For one, there is a large amount of outside support for Cuomo, and a large amount of outside opposition for Mamdani. Eric Adams has very low values for every category, indicating that there is either not sufficient data or that outside groups are skeptical of his chances to win, thus choosing to put their money elsewhere.</p>
+<p> The Campaign Finance Board provides data on which organizations spend money on independent expenditures, and here some observations are to be made. This data names representatives and the board of directors for each organization, and provides occupational data for these individuals as well. Notably, the bulk of Cuomo's funds (14.9 million or 82% of his total IE support) is from a corporation known as <q>Fix the City Inc</q> which is primarily represented by members from various law firms, a consulting agency, a medical center, and a large corporate construction company. Unsurprisingly, this organization has also dumped 7.9 million dollars in opposition to Mamdani's campaign (94% of his total opposition IE!), making up both a majority of Mamdani’s opposition and a majority of Cuomo’s support. </p>
