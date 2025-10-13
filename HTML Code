@@ -1,6 +1,15 @@
 <!DOCTYPE html>
 <html>
 <head>
+WebFontConfig = {"google":{"families":["Abril+Fatface:r:latin,latin-ext","Work+Sans:r,i,b,bi:latin,latin-ext"]},"api_url":"https:\/\/fonts-api.wp.com\/css"};
+  (function() {
+    var wf = document.createElement('script');
+    wf.src = '/wp-content/plugins/custom-fonts/js/webfont.js';
+    wf.type = 'text/javascript';
+    wf.async = 'true';
+    var s = document.getElementsByTagName('script')[0];
+    s.parentNode.insertBefore(wf, s);
+	})();
 <title>Independent Expenditure in the NYC Mayoral Race</title>
 </head>
 <body>
